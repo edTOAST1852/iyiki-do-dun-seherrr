@@ -1,0 +1,101 @@
+<!doctype html>
+<html lang="tr">
+<head>
+  <meta charset="utf-8" />
+  <meta name="viewport" content="width=device-width,initial-scale=1,viewport-fit=cover" />
+  <title>İyi ki doğdun Seher 🌙💙</title>
+  <style>
+    body{
+      margin:0;
+      height:100vh;
+      display:flex;
+      align-items:center;
+      justify-content:center;
+      background:#0b0f18; /* karanlık arka plan */
+      overflow:hidden;
+      font-family:Inter,system-ui,Arial;
+    }
+
+    /* Çiçek büyüme animasyonu */
+    @keyframes bloom {
+      0% { transform: scale(0.1) translateY(80px); opacity:0; }
+      60% { transform: scale(1.05) translateY(0); opacity:1; }
+      100% { transform: scale(1) translateY(0); }
+    }
+
+    /* Rüzgar sağ-sol sallanma */
+    @keyframes sway {
+      0% { transform: translateX(0px); }
+      50% { transform: translateX(16px); }
+      100% { transform: translateX(0px); }
+    }
+
+    /* Yazı fade-in */
+    @keyframes fadeText {
+      0% { opacity:0; transform:translateY(20px); }
+      100% { opacity:1; transform:translateY(0px); }
+    }
+
+    .container{
+      position:relative;
+      display:flex;
+      flex-direction:column;
+      align-items:center;
+      justify-content:center;
+    }
+
+    .flower{
+      animation: bloom 1.8s ease-out forwards, sway 4s ease-in-out infinite 2s;
+    }
+
+    h1{
+      color:#d4e7ff;
+      font-size:32px;
+      margin-top:28px;
+      opacity:0;
+      animation: fadeText 1.8s ease-out forwards;
+      animation-delay:1.2s;
+      text-align:center;
+      letter-spacing:1px;
+    }
+
+    svg{
+      width:200px;
+      height:auto;
+      filter:drop-shadow(0 0 12px rgba(80,150,255,0.4));
+    }
+
+    @media(max-width:500px){
+      svg{width:150px}
+      h1{font-size:26px}
+    }
+  </style>
+</head>
+<body>
+  <div class="container">
+
+    <!-- Mavi çiçek + yapraklı SVG -->
+    <svg class="flower" viewBox="0 0 200 260" xmlns="http://www.w3.org/2000/svg">
+      <!-- Sap -->
+      <rect x="96" y="90" width="8" height="120" fill="#62a86f" />
+
+      <!-- Yapraklar -->
+      <path d="M100 140 C 40 130, 40 170, 100 165" fill="#5fbf75" />
+      <path d="M104 150 C 160 150, 160 190, 104 175" fill="#5fbf75" />
+
+      <!-- Mavi Çiçek -->
+      <g>
+        <circle cx="100" cy="70" r="32" fill="#6bb7ff" />
+        <circle cx="74" cy="58" r="22" fill="#8fccff" />
+        <circle cx="122" cy="62" r="18" fill="#8fccff" />
+        <circle cx="108" cy="90" r="20" fill="#5aa8ff" />
+        <circle cx="82" cy="88" r="17" fill="#5aa8ff" />
+        <!-- Orta kısım -->
+        <circle cx="100" cy="75" r="10" fill="#ffe59e" />
+      </g>
+    </svg>
+
+    <h1>İyi ki doğdun Seher :)</h1>
+  </div>
+</body>
+</html>
